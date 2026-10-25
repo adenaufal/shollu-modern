@@ -4,7 +4,7 @@
 
 Aplikasi desktop pengingat waktu sholat yang dibangun ulang dari **[Shollu](https://github.com/ebta/shollu)** karya **Ebta Setiawan** (2004–2012), menggunakan Rust, Tauri 2, dan SolidJS.
 
-**Status per 30 September 2026:** versi aplikasi **1.0.0** sudah berada di `main` dan dikonfirmasi berfungsi oleh pengguna pada Windows. Installer Windows lokal sudah dibuat. Distribusi publik dan signing ditunda sampai pengguna siap membagikannya; belum ada installer v1 yang diterbitkan di GitHub Releases.
+**Status per 30 September 2026:** versi aplikasi **1.0.0** sudah berada di `main` dan dikonfirmasi berfungsi oleh pengguna pada Windows. Installer Windows lokal sudah dibuat. Distribusi publik dan signing ditunda sampai pengguna siap membagikannya; belum ada installer v1 yang diterbitkan.
 
 [Panduan v1](docs/V1.md) · [Dokumentasi](docs/README.md) · [Changelog](CHANGELOG.md) · [Roadmap](docs/ROADMAP.md)
 
@@ -35,7 +35,7 @@ Mode **Tenang** memakai rail ikon, kartu hitung mundur, dan day arc. Mode **Ring
 | Ashar | `azan-egypt.mp3` |
 | Magrib | `azan-dammam.mp3` |
 
-`dua.mp3` diputar setelah adzan dalam antrean yang sama. Tombol Hentikan membatalkan keduanya. File kustom mengganti suara adzan untuk semua waktu sholat dan tetap diikuti doa. Syuruq tidak memicu adzan. `basmallah.mp3` dan `hamdallah.mp3` sudah disertakan, dengan fungsi lanjutan ditunda di [issue #45](https://github.com/adenaufal/shollu-modern/issues/45). Asal file dan notice lisensi ada di [direktori audio](src-tauri/audio/README.md).
+`dua.mp3` diputar setelah adzan dalam antrean yang sama. Tombol Hentikan membatalkan keduanya. File kustom mengganti suara adzan untuk semua waktu sholat dan tetap diikuti doa. Syuruq tidak memicu adzan. `basmallah.mp3` dan `hamdallah.mp3` sudah disertakan, dengan fungsi lanjutan ditunda di issue #45. Asal file dan notice lisensi ada di [direktori audio](src-tauri/audio/README.md).
 
 ## Mencoba dan membangun aplikasi
 
@@ -48,7 +48,7 @@ Untuk mencoba sendiri, gunakan installer Windows lokal hasil build. Signing tida
 - Rincian dependensi sistem dan alur kontribusi: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```sh
-git clone https://github.com/adenaufal/shollu-modern.git
+git clone https://gitlab.com/adenaufal/shollu-modern.git
 cd shollu-modern
 pnpm install --frozen-lockfile
 pnpm tauri dev
@@ -74,7 +74,7 @@ cargo test --locked --manifest-path src-tauri/Cargo.toml --lib
 cargo clippy --locked --manifest-path src-tauri/Cargo.toml --lib -- -D warnings
 ```
 
-Baseline v1: **38 tes Rust**, **6 tes frontend**, pemeriksaan TypeScript/build, Clippy tanpa warning, dan **17 kelompok uji desktop Windows** terhadap aplikasi release serta IPC Tauri asli. CI memeriksa frontend dan Rust pada Windows, macOS, serta Linux. Uji interaksi native dan konfirmasi pengguna dilakukan di Windows; hasil CI tidak menggantikan pengujian antarmuka native pada platform lain. Aksi shutdown/hibernasi tidak dieksekusi dalam smoke test.
+Baseline v1: **38 tes Rust**, **6 tes frontend**, pemeriksaan TypeScript/build, Clippy tanpa warning, dan **17 kelompok uji desktop Windows** terhadap aplikasi release serta IPC Tauri asli. CI GitHub Actions (`.github/workflows/ci.yml`) memeriksa frontend dan Rust pada Windows, macOS, serta Linux; workflow ini tidak berjalan di GitLab. Uji interaksi native dan konfirmasi pengguna dilakukan di Windows; hasil CI tidak menggantikan pengujian antarmuka native pada platform lain. Aksi shutdown/hibernasi tidak dieksekusi dalam smoke test.
 
 Petunjuk `pnpm test:desktop`, konfigurasi uji terisolasi, dan pintasan tersedia di [panduan v1](docs/V1.md).
 

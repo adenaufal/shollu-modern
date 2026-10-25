@@ -4,7 +4,7 @@
 
 A desktop prayer reminder rebuilt from **[Shollu](https://github.com/ebta/shollu)** by **Ebta Setiawan** (2004–2012), using Rust, Tauri 2, and SolidJS.
 
-**Status as of September 30, 2026:** application version **1.0.0** is on `main` and the user has confirmed it works on Windows. A local Windows installer has been built. Public distribution and signing are deferred until the user is ready to share it; no v1 installer has been published on GitHub Releases.
+**Status as of September 30, 2026:** application version **1.0.0** is on `main` and the user has confirmed it works on Windows. A local Windows installer has been built. Public distribution and signing are deferred until the user is ready to share it; no v1 installer has been published.
 
 [v1 guide (Indonesian)](docs/V1.md) · [Documentation](docs/README.md) · [Changelog](CHANGELOG.md) · [Roadmap](docs/ROADMAP.md)
 
@@ -35,7 +35,7 @@ A desktop prayer reminder rebuilt from **[Shollu](https://github.com/ebta/shollu
 | Asr | `azan-egypt.mp3` |
 | Maghrib | `azan-dammam.mp3` |
 
-`dua.mp3` follows the adhan in the same queue. Stop cancels both. A custom file overrides the adhan recording for all prayers and still precedes dua. Sunrise never triggers adhan. `basmallah.mp3` and `hamdallah.mp3` are included, with runtime behavior deferred in [issue #45](https://github.com/adenaufal/shollu-modern/issues/45). Provenance and original license notices are documented in [the audio directory](src-tauri/audio/README.md).
+`dua.mp3` follows the adhan in the same queue. Stop cancels both. A custom file overrides the adhan recording for all prayers and still precedes dua. Sunrise never triggers adhan. `basmallah.mp3` and `hamdallah.mp3` are included, with runtime behavior deferred in issue #45. Provenance and original license notices are documented in [the audio directory](src-tauri/audio/README.md).
 
 ## Try or build the application
 
@@ -48,7 +48,7 @@ For personal testing, use a locally built Windows installer. Signing is not requ
 - System dependencies and contribution instructions: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```sh
-git clone https://github.com/adenaufal/shollu-modern.git
+git clone https://gitlab.com/adenaufal/shollu-modern.git
 cd shollu-modern
 pnpm install --frozen-lockfile
 pnpm tauri dev
@@ -74,7 +74,7 @@ cargo test --locked --manifest-path src-tauri/Cargo.toml --lib
 cargo clippy --locked --manifest-path src-tauri/Cargo.toml --lib -- -D warnings
 ```
 
-The v1 baseline has **38 Rust tests**, **6 frontend tests**, TypeScript/production build checks, Clippy with warnings denied, and **17 Windows desktop smoke groups** against the release application and real Tauri IPC. CI checks frontend and Rust on Windows, macOS, and Linux. Native interaction testing and user confirmation took place on Windows; CI does not replace native UI testing on the other platforms. Shutdown/hibernate actions are not executed by the smoke test.
+The v1 baseline has **38 Rust tests**, **6 frontend tests**, TypeScript/production build checks, Clippy with warnings denied, and **17 Windows desktop smoke groups** against the release application and real Tauri IPC. GitHub Actions CI (`.github/workflows/ci.yml`) checks frontend and Rust on Windows, macOS, and Linux; it does not run on GitLab. Native interaction testing and user confirmation took place on Windows; CI does not replace native UI testing on the other platforms. Shutdown/hibernate actions are not executed by the smoke test.
 
 See [the v1 guide](docs/V1.md) for `pnpm test:desktop`, isolated configuration, and keyboard shortcuts.
 
