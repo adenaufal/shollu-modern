@@ -23,7 +23,7 @@ Perkenalkan, saya **[Nama Anda]**, salah satu pengembang perangkat lunak asal In
 Sebagaimana kita ketahui, aplikasi pengingat waktu sholat Shollu (terutama versi terakhir v3.10) telah membantu umat Muslim di Indonesia. Untuk menghormati warisan karya Mas Ebta tersebut, saya bersama para kontributor di GitHub mengembangkan **Shollu Modern**, aplikasi desktop modern yang terinspirasi oleh Shollu untuk Windows, macOS, dan Linux.
 
 Proyek ini bernama **Shollu Modern** dan kode sumbernya tersedia untuk penggunaan non-komersial di bawah lisensi *PolyForm Noncommercial 1.0.0*. Versi 1.0.0 saat ini berada di cabang utama (`main`); rilis publik v1 belum diterbitkan. Repositori:
-👉 https://github.com/adenaufal/shollu-modern
+👉 https://gitlab.com/adenaufal/shollu-modern
 
 Dalam proses pembangunan ulang ini, kami sangat menjaga keaslian kerja keras Mas Ebta terdahulu. Beberapa detail teknis yang kami lakukan antara lain:
 1. Memporting rumus kalkulasi astronomi waktu sholat asli dari file kode `Shollu.pas` (Delphi) ke bahasa **Rust** yang super cepat dan aman.
@@ -67,7 +67,7 @@ My name is **[Your Name]**, a software developer from Indonesia. I am writing to
 For a generation of Indonesian Muslims, Shollu was a trusted and pioneering companion on our Windows computers. To honor your contributions and ensure your work continues to serve the community, I and a group of developers have built a modern, open-source, and strictly non-commercial rebuild called **Shollu Modern**.
 
 The project repository is hosted on GitHub:
-👉 https://github.com/adenaufal/shollu-modern
+👉 https://gitlab.com/adenaufal/shollu-modern
 
 To preserve the historical lineage and integrity of your work, we have carefully ported your original codebase structure:
 1. Ported the core prayer time calculation algorithm directly from your legacy `Shollu.pas` (Delphi/Pascal) file into high-performance **Rust**.
